@@ -1,0 +1,6 @@
+@WEB_ALPHA_HostAddress = http://localhost:5014
+
+GET {{WEB_ALPHA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
